@@ -1,0 +1,60 @@
+MÉSZÁROS BÁLINT
+VILLAMOSMÉRNÖK
+1082 Budapest, Magyarország | meszarosbalint63@gmail.com | (+36) 705499989 | github.com/mbalintka
+Állampolgárság: magyar, román | Születési dátum: 2003.06.21.
+SZAKMAI ÖSSZEFOGLALÓ
+Végzős villamosmérnök BSc hallgató a BME Irányító rendszerek specializációján, akit a robotika és a mesterséges intelligencia összefonódása
+érdekel: látórendszerek, önvezető funkciók és ipari irányítórendszerek. Önvezető járműves projektekben szerzett gyakorlati tapasztalatot ROS 2-
+vel, vizuális SLAM-mel, kamerakalibrációval és pályakövető szabályozással – szimulációban és valós hardveren (Jetson Nano, RealSense)
+egyaránt. Product engineer gyakornokként MI-alapú rendszereket és adatpipeline-okat épített Python, TypeScript és SQL nyelven, a
+megbízhatóságra és a mérhető minőségre fókuszálva.
+ROBOTIKA ÉS ÖNVEZETŐ PROJEKTEK
+droideka – önálló laboratórium, BME: önvezető RC buggy vizuális SLAM-mel github.com/mbalintka/droideka
+BME SharkTeam – önvezető autós hallgatói csapat, csapattag 1 év
+SZAKMAI TAPASZTALAT
+Product Engineer gyakornok, Azta Kft. 2026. jún. – jelenleg
+Budapest (távmunka), Magyarország
+TOVÁBBI PROJEKTEK
+Növénybetegség-felismerés, UPC kurzusprojekt (4 fős csapat) 2026
+Jale, adatalapú intelligenciaplatform jalestudio.com
+TANULMÁNYOK
+Universitat Politècnica de Catalunya, Barcelona, Spanyolország 2026. szept. –
+Elektronikai mérnök, elektronika és automatizálás szakirány
+Budapesti Műszaki és Gazdaságtudományi Egyetem, Budapest, Magyarország 2023. szept. –
+Villamosmérnök BSc, Irányító rendszerek specializáció
+Universitatea Tehnică din Cluj-Napoca, Kolozsvár, Románia 2022. márc. – 2023. jún.
+Elektronikai, távközlési és informatikai mérnök (nem befejezett)
+KÉSZSÉGEK ÉS NYELVTUDÁS
+Robotika és irányítás: ROS 2 (Humble, Nav2), vizuális SLAM (DROID-SLAM), Pure Pursuit pályakövetés, sztereókamera-kalibráció, szimuláció
+(BeamNG)
+Beágyazott és edge: Jetson Nano, Intel RealSense D435i, ZeroMQ, Linux
+Programozás: Python, C/C++, TypeScript, SQL
+MI és gépi látás: PyTorch, OpenCV, LLM-ek és RAG, LLM-kiértékelés, MLOps (DVC, Great Expectations)
+Felhő és eszközök: Docker, AWS (Lambda, ECS, EKS, S3), Git/GitHub, GitLab
+Nyelvek: magyar ★★★★★   román ★★★★★   angol ★★★★★
+HOBBIK ÉS ÉRDEKLŐDÉSI KÖRÖK
+A BME Motorsport csapat korábbi tagja, a Simonyi Károly Szakkollégium rádióamatőr csapatának (HA5KFU) újonc tagja, a SiLabs Smart Home
+IoT Hackathon 1. helyezettje
+Tanítás–követés (teach-and-repeat) elvű önvezető funkció kialakítása egy HPI Trophy Buggy RC autóra: a kézi vezetéssel betanított útvonalat a
+jármű önállóan követi.
+•
+Lokalizáció DROID-SLAM mélytanulásos vizuális SLAM-mel (Intel RealSense D435i kamera, CUDA-s GPU-szerver), pályakövetés saját Pure
+Pursuit szabályozóval Jetson Nanón.
+•
+Elosztott architektúra: ZeroMQ-alapú kép- és pózadatfolyam a Jetson és a GPU-szerver között, ROS 2 Humble node-ok a kormányszervó és az
+ESC vezérlésére (/cmd_vel).
+•
+Sztereókamera kalibrációja a csapat látórendszeréhez.•
+Nav2-alapú önvezető funkció megvalósítása ROS 2-vel, BeamNG szimulációs környezetben.•
+Egy retrieval-alapú jogi/adózási MI benchmarkingjának vezetése 8 európai joghatóságban; sikermetrikák és megismételhető kiértékelési
+módszertan kidolgozása.
+•
+TypeScript-alapú pontozóeszközök fejlesztése az LLM-kimenetek minőségmérésének automatizálására.•
+Adatbetöltő pipeline-ok építése vegyes formátumú jogszabályi adatokból többnyelvű pgvector keresési korpuszba.•
+Az adatbetöltés konténerizálása és éjszakai szinkronizációk ütemezése Dockerrel, AWS ECS-re telepítve.•
+Levélfotók alapján növénybetegségeket felismerő képosztályozó (PyTorch); a pipeline és az infrastruktúra felelőse: adatvalidáció (Great
+Expectations, DVC), szerver nélküli telepítés AWS Lambdára.
+•
+Többnyelvű adatbetöltés, eseményklaszterezés, entitáskinyerés és tudásgráf fejlesztése nyílt adatokból készülő, cégspecifikus
+összefoglalókhoz.
+•

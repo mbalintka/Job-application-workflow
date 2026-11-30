@@ -1,0 +1,48 @@
+MÉSZÁROS BÁLINT
+PRODUCT ENGINEER
+Budapest 1082, Hungary | meszarosbalint63@gmail.com | (+36) 705499989
+Personal Details:
+Hungarian, Romanian | 21/06/2003
+PROFESSIONAL SUMMARY
+Final-year Electrical Engineering BSc student at BME and product engineer with hands-on experience building
+AI-powered products end to end, from LLM pipelines and retrieval-augmented generation to data ingestion and
+evaluation, in Python, TypeScript, and SQL. A curious, product-minded problem solver who uses AI coding tools daily,
+takes responsibility for the accuracy of their output, and enjoys turning messy real-world data into useful products.
+WORK EXPERIENCE
+Product Engineer Intern, Azta Kft. Jun 2026 to Present
+Budapest(remote), Hungary
+PROJECTS
+Jale, data-based intelligence platform jalestudio.com
+Plant Disease Detection, UPC course project (team of 4) 2026
+HOBBIES AND INTERESTS
+formal member of the BME Motorsport team, onboarding member of the Simonyi Károly Szakkolégium's amateur radio team
+(HA5KFU), member of BME SharkTeam (self-driving team), 1st prize winner at SiLabs' Smart Home IoT Hackathon
+EDUCATION AND TRAINING
+Universitatea Tehnica din Cluj-Napoca, Cluj-Napoca (Kolozsvár), Romania Mar 2022 to Jun 2023
+Electronics, Telecommunications and IT engineer (not complete)
+Budapesti Műszaki és Gazdaságtudományi Egyetem, Budapest, Hungary Sept 2023
+Electrical Engineer, field of study Electronics and automation
+Universitat Politecnica de Catalunya, Barcelona, Spain Sept 2026
+Electronics Engineer, field of study Electronics and automation
+SKILLS
+AI and data: LLM APIs, prompt design, RAG, embeddings and vector search (PostgreSQL/pgvector), LLM evaluation,
+machine learning (PyTorch), MLOps (DVC, Great Expectations)
+Programming: Python, TypeScript, SQL, C/C++, AI-assisted development with Claude Code
+Cloud and tooling: Docker, AWS (Lambda, ECS, EKS, S3, API Gateway, Serverless), Git/GitHub, GitLab, Linux
+LANGUAGES
+English ★★★★★ Romanian ★★★★★ Hungarian ★★★★★
+Led benchmarking of a retrieval-based legal/tax AI across 8 European jurisdictions, audited against primary sources.•
+Defined success metrics and a repeatable evaluation method (trap questions, source audits, error taxonomies).•
+Developed TypeScript scoring tooling to automate quality measurement of LLM output.•
+Built ingestion pipelines turning messy multi-format legislative data into a multilingual pgvector search corpus.•
+Reported findings as benchmark reports and prioritized worklists, explaining technical failure modes in plain terms.•
+Containerized ingestion and scheduled nightly corpus syncs with Docker, deploying on AWS ECS.•
+Worked AI-first: used Claude Code daily, critically reviewing and testing AI-generated code.•
+Worked on the development of Jale, which turns multi-source open data (news, legislative portals, registries, tender
+boards) into company-specific briefs for compliance and marketing teams.
+•
+Built multilingual ingestion into one normalized schema, with deduplication and model-based relevance scoring.•
+Worked on event clustering, entity extraction with retrieval agents, and a knowledge graph linking the entities.•
+Contributed to company profiles and watchlists that improve with user feedback, and to ranked brief delivery.•
+Team ML project: image classifier detecting plant diseases from leaf photos; owned pipeline and infrastructure.•
+Added data validation (Great Expectations, DVC) and deployed the model serverlessly on AWS Lambda.•

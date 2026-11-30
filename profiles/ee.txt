@@ -1,0 +1,58 @@
+MÉSZÁROS BÁLINT
+ELECTRICAL ENGINEER
+Budapest 1082, Hungary | meszarosbalint63@gmail.com | (+36) 705499989 | github.com/mbalintka
+Nationality: Hungarian, Romanian | Date of birth: 21/06/2003
+PROFESSIONAL SUMMARY
+Final-year Electrical Engineering BSc student at BME, specializing in Control Systems, interested in the intersection of robotics and artificial
+intelligence: vision systems, autonomous driving functions and industrial control systems. Hands-on experience from self-driving vehicle projects
+with ROS 2, visual SLAM, camera calibration and path-tracking control, both in simulation and on real hardware (Jetson Nano, RealSense). As a
+product engineer intern, built AI-powered systems and data pipelines in Python, TypeScript and SQL, with a focus on reliability and measurable
+quality.
+ROBOTICS AND AUTONOMOUS DRIVING PROJECTS
+droideka – Project Laboratory, BME: self-driving RC buggy with visual SLAM github.com/mbalintka/droideka
+BME SharkTeam – student self-driving car team, team member 1 year
+WORK EXPERIENCE
+Product Engineer Intern, Azta Kft. Jun 2026 to Present
+Budapest (remote), Hungary
+OTHER PROJECTS
+Plant Disease Detection, UPC course project (team of 4) 2026
+Jale, data-based intelligence platform jalestudio.com
+EDUCATION AND TRAINING
+Universitat Politècnica de Catalunya, Barcelona, Spain Sept 2026 to Present
+Electronics Engineer, field of study Electronics and automation
+Budapesti Műszaki és Gazdaságtudományi Egyetem (BME), Budapest, Hungary Sept 2023 to Present
+Electrical Engineering BSc, Control Systems specialization
+Universitatea Tehnică din Cluj-Napoca, Cluj-Napoca (Kolozsvár), Romania Mar 2022 to Jun 2023
+Electronics, Telecommunications and IT engineer (not completed)
+SKILLS AND LANGUAGES
+Robotics and control: ROS 2 (Humble, Nav2), visual SLAM (DROID-SLAM), Pure Pursuit path tracking, stereo camera calibration, simulation
+(BeamNG)
+Embedded and edge: Jetson Nano, Intel RealSense D435i, ZeroMQ, Linux
+Programming: Python, C/C++, TypeScript, SQL
+AI and computer vision: PyTorch, OpenCV, LLMs and RAG, LLM evaluation, MLOps (DVC, Great Expectations)
+Cloud and tooling: Docker, AWS (Lambda, ECS, EKS, S3), Git/GitHub, GitLab
+Languages: Hungarian ★★★★★   Romanian ★★★★★   English ★★★★★
+HOBBIES AND INTERESTS
+Former member of the BME Motorsport team, onboarding member of the Simonyi Károly Szakkollégium's amateur radio team (HA5KFU), 1st prize
+winner at SiLabs' Smart Home IoT Hackathon
+Built a teach-and-repeat autonomous driving function for an HPI Trophy Buggy RC car: the vehicle autonomously follows a path taught by
+manual driving.
+•
+Localization with DROID-SLAM deep-learning visual SLAM (Intel RealSense D435i camera, CUDA GPU server), path tracking with a custom
+Pure Pursuit controller on a Jetson Nano.
+•
+Distributed architecture: ZeroMQ-based image and pose streams between the Jetson and the GPU server, ROS 2 Humble nodes driving the
+steering servo and ESC (/cmd_vel).
+•
+Calibrated a stereo camera for the team's vision system.•
+Implemented a Nav2-based autonomous driving function with ROS 2 in a BeamNG simulation environment.•
+Led benchmarking of a retrieval-based legal/tax AI across 8 European jurisdictions; defined success metrics and a repeatable evaluation
+method.
+•
+Developed TypeScript scoring tooling to automate quality measurement of LLM output.•
+Built ingestion pipelines turning messy multi-format legislative data into a multilingual pgvector search corpus.•
+Containerized ingestion and scheduled nightly syncs with Docker, deploying on AWS ECS.•
+Image classifier detecting plant diseases from leaf photos (PyTorch); owned pipeline and infrastructure: data validation (Great Expectations,
+DVC), serverless deployment on AWS Lambda.
+•
+Worked on multilingual ingestion, event clustering, entity extraction and a knowledge graph for company-specific briefs built from open data.•

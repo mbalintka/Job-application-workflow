@@ -1,0 +1,50 @@
+MÉSZÁROS BÁLINT
+PRODUCT ENGINEER
+1082 Budapest, Magyarország | meszarosbalint63@gmail.com | (+36) 705499989
+Személyes adatok:
+Állampolgárság: magyar, román | Születési dátum: 2003.06.21.
+SZAKMAI ÖSSZEFOGLALÓ
+Végzős villamosmérnök BSc hallgató a BME-n, és product engineer, gyakorlati tapasztalattal MI-alapú termékek teljes körű fejlesztésében –
+LLM-pipeline-októl és retrieval-augmented generationtől (RAG) az adatbetöltésig és kiértékelésig – Python, TypeScript és SQL nyelven.
+Kíváncsi, termékszemléletű problémamegoldó, aki naponta használ MI-alapú kódolóeszközöket, felelősséget vállal azok kimenetének
+helyességéért, és szívesen alakítja a zajos, valós adatokat hasznos termékekké.
+SZAKMAI TAPASZTALAT
+Product Engineer gyakornok, Azta Kft. 2026. jún. – jelenleg
+Budapest (távmunka), Magyarország
+PROJEKTEK
+Jale, adatalapú intelligenciaplatform jalestudio.com
+Növénybetegség-felismerés, UPC kurzusprojekt (4 fős csapat) 2026
+HOBBIK ÉS ÉRDEKLŐDÉSI KÖRÖK
+A BME Motorsport csapat korábbi tagja, a Simonyi Károly Szakkollégium rádióamatőr csapatának (HA5KFU) újonc tagja, a BME SharkTeam
+(önvezető autós csapat) tagja, a SiLabs Smart Home IoT Hackathon 1. helyezettje
+TANULMÁNYOK
+Universitatea Tehnică din Cluj-Napoca, Kolozsvár, Románia 2022. márc. – 2023. jún.
+Elektronikai, távközlési és informatikai mérnök (nem befejezett)
+Budapesti Műszaki és Gazdaságtudományi Egyetem, Budapest, Magyarország 2023. szept. –
+Villamosmérnök BSc, Irányító rendszerek specializáció
+Universitat Politècnica de Catalunya, Barcelona, Spanyolország 2026. szept. –
+Elektronikai mérnök, elektronika és automatizálás szakirány
+KÉSZSÉGEK
+MI és adat: LLM API-k, promptírás, RAG, embeddingek és vektoros keresés (PostgreSQL/pgvector), LLM-kiértékelés, gépi tanulás (PyTorch),
+MLOps (DVC, Great Expectations)
+Programozás: Python, TypeScript, SQL, C/C++, MI-támogatott fejlesztés Claude Code-dal
+Felhő és eszközök: Docker, AWS (Lambda, ECS, EKS, S3, API Gateway, Serverless), Git/GitHub, GitLab, Linux
+NYELVTUDÁS
+Angol ★★★★★ Román ★★★★★ Magyar ★★★★★
+Egy retrieval-alapú jogi/adózási MI benchmarkingjának vezetése 8 európai joghatóságban, elsődleges jogforrásokkal ellenőrizve.•
+Sikermetrikák és megismételhető kiértékelési módszertan kidolgozása (csapdakérdések, forrásauditok, hibataxonómiák).•
+TypeScript-alapú pontozóeszközök fejlesztése az LLM-kimenetek minőségmérésének automatizálására.•
+Adatbetöltő pipeline-ok építése, amelyek a vegyes formátumú jogszabályi adatokat többnyelvű pgvector keresési korpusszá alakítják.•
+Az eredmények bemutatása benchmark-riportokban és priorizált feladatlistákban, a technikai hibamódok közérthető magyarázatával.•
+Az adatbetöltés konténerizálása és éjszakai korpusz-szinkronizációk ütemezése Dockerrel, AWS ECS-re telepítve.•
+MI-first munkavégzés: a Claude Code napi használata, az MI által generált kód kritikus átnézésével és tesztelésével.•
+Részvétel a Jale fejlesztésében, amely több forrásból származó nyílt adatokat (hírek, jogszabályportálok, nyilvántartások, közbeszerzési
+felületek) alakít cégspecifikus összefoglalókká compliance- és marketingcsapatok számára.
+•
+Többnyelvű adatbetöltés építése egységes, normalizált sémába, deduplikációval és modellalapú relevanciapontozással.•
+Eseményklaszterezés, entitáskinyerés retrieval-ágensekkel, valamint az entitásokat összekötő tudásgráf fejlesztése.•
+Közreműködés a felhasználói visszajelzések alapján fejlődő cégprofilok és figyelőlisták, valamint a rangsorolt összefoglalók kézbesítésének
+fejlesztésében.
+•
+Csapatos ML-projekt: levélfotók alapján növénybetegségeket felismerő képosztályozó; a pipeline és az infrastruktúra felelőse.•
+Adatvalidáció bevezetése (Great Expectations, DVC) és a modell szerver nélküli telepítése AWS Lambdára.•
