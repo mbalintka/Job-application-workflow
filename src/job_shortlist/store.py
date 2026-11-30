@@ -6,7 +6,7 @@ from job_shortlist.models import Draft, FillResult, Match, Posting
 
 class Store:
     def __init__(self, path: str) -> None:
-        self._db = sqlite3.connect(path)
+        self._db = sqlite3.connect(path, check_same_thread=False)
         self._db.row_factory = sqlite3.Row
         self._db.execute(
             """

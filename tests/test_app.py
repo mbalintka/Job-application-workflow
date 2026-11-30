@@ -1,3 +1,5 @@
+import threading
+
 from job_shortlist.app import App
 from job_shortlist.models import Draft, Match, Posting
 from job_shortlist.store import Store
@@ -15,6 +17,25 @@ def test_page_lists_only_the_strong_match(tmp_path):
     assert "villamosmernok" in html
     assert "Tisztelt!" in html
     assert "Submit application" not in html
+
+
+def test_handle_from_another_thread(tmp_path):
+    store = Store(str(tmp_path / "jobs.db"))
+    store.save_posting(Posting("p1", "profession", "https://www.profession.hu/1", "Thread-safe job", "A", "áramkör"))
+    store.save_match(Match("p1", 80, True, "hardware", "villamosmernok", "ok"))
+    store.save_draft(Draft("p1", "hu", "villamosmernok", "Szia", {}))
+    result: dict = {}
+
+    def worker() -> None:
+        status, html = App(store, llm=None).handle("GET", "/", None)
+        result["status"] = status
+        result["html"] = html
+
+    thread = threading.Thread(target=worker)
+    thread.start()
+    thread.join()
+    assert result["status"] == 200
+    assert "Thread-safe job" in result["html"]
 
 
 def test_mark_applied_removes_it_from_the_page(tmp_path):
