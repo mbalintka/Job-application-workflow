@@ -8,7 +8,7 @@ class LLM(Protocol):
     def complete(self, prompt: str) -> str: ...
 
 
-HAIKU_INFERENCE_PROFILE = "eu.anthropic.claude-haiku-5-5"
+DEFAULT_BEDROCK_MODEL = "openai.gpt-oss-20b-1:0"
 
 
 class OpenRouter:
@@ -40,7 +40,7 @@ class Bedrock:
         profile: str | None = None,
         session_factory=None,
     ) -> None:
-        self.model = model or os.environ.get("BEDROCK_MODEL_ID", HAIKU_INFERENCE_PROFILE)
+        self.model = model or os.environ.get("BEDROCK_MODEL_ID", DEFAULT_BEDROCK_MODEL)
         self.region = region or os.environ.get("AWS_REGION") or os.environ.get("AWS_DEFAULT_REGION") or "eu-north-1"
         self.profile = profile or os.environ.get("AWS_PROFILE", "personal")
         self._client = client

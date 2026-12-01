@@ -3,7 +3,7 @@ import pytest
 from job_shortlist.app import make_app
 from job_shortlist.llm import Bedrock, live_llm
 
-HAIKU_PROFILE = "eu.anthropic.claude-haiku-5-5"
+OPENAI_MODEL = "openai.gpt-oss-20b-1:0"
 
 
 class FakeRuntime:
@@ -42,11 +42,11 @@ def _clear_llm_env(monkeypatch) -> None:
         monkeypatch.delenv(name, raising=False)
 
 
-def test_bedrock_complete_uses_haiku_inference_profile(monkeypatch):
+def test_bedrock_complete_uses_cheapest_openai_model(monkeypatch):
     _clear_llm_env(monkeypatch)
     runtime = FakeRuntime()
     assert Bedrock(client=runtime).complete("score this") == "pong"
-    assert runtime.call["modelId"] == HAIKU_PROFILE
+    assert runtime.call["modelId"] == OPENAI_MODEL
     assert runtime.call["messages"] == [{"role": "user", "content": [{"text": "score this"}]}]
     assert runtime.call["inferenceConfig"]["maxTokens"] == 2048
 
@@ -74,7 +74,7 @@ def test_env_overrides_bedrock_profile_region_and_model(monkeypatch):
     _clear_llm_env(monkeypatch)
     monkeypatch.setenv("AWS_PROFILE", "other")
     monkeypatch.setenv("AWS_REGION", "eu-west-1")
-    monkeypatch.setenv("BEDROCK_MODEL_ID", "eu.anthropic.claude-haiku-4-5-20251001-v1:0")
+    monkeypatch.setenv("BEDROCK_MODEL_ID", "openai.gpt-oss-120b-1:0")
     session = {}
 
     def factory(profile_name):
@@ -85,7 +85,7 @@ def test_env_overrides_bedrock_profile_region_and_model(monkeypatch):
     recorded = session["value"]
     assert recorded.profile_name == "other"
     assert recorded.region_name == "eu-west-1"
-    assert recorded.runtime.call["modelId"] == "eu.anthropic.claude-haiku-4-5-20251001-v1:0"
+    assert recorded.runtime.call["modelId"] == "openai.gpt-oss-120b-1:0"
 
 
 def test_live_llm_defaults_to_bedrock_without_openrouter_key(monkeypatch):

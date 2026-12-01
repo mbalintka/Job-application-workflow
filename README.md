@@ -5,10 +5,10 @@ Local Mac tool that lists strong job matches from Profession.hu, LinkedIn, and S
 ## Setup
 
 1. Copy the four CV texts into `profiles/` (`resume.txt`, `ee.txt`, `oneletrajz.txt`, `villamosmernok.txt`).
-2. Use AWS profile `personal` in Region `eu-north-1`. The default live model is the Claude Haiku inference profile `eu.anthropic.claude-haiku-5-5` (Bedrock does not offer on-demand Haiku in this Region). OpenRouter is no longer required for the default path. Optional overrides: `AWS_PROFILE`, `AWS_REGION` (or `AWS_DEFAULT_REGION`), and `BEDROCK_MODEL_ID`. Set `LLM_PROVIDER=openrouter` plus `OPENROUTER_API_KEY` only if you want the old client.
+2. Use AWS profile `personal` in Region `eu-north-1`. The default live model is OpenAI `openai.gpt-oss-20b-1:0`, on-demand in this Region. It is the cheapest OpenAI model listed as ACTIVE there. No EU inference profile exists for OpenAI models in this Region, and this model does not require one. OpenRouter is no longer required for the default path. Optional overrides: `AWS_PROFILE`, `AWS_REGION` (or `AWS_DEFAULT_REGION`), and `BEDROCK_MODEL_ID`. Set `LLM_PROVIDER=openrouter` plus `OPENROUTER_API_KEY` only if you want the old client.
 3. Install dependencies: `uv sync --all-groups` (editable install; `python -m job_shortlist.app` works without setting `PYTHONPATH`).
 
-Claude Haiku has to be invocable on this AWS project before a live letter or score will succeed. In the Bedrock console for `eu-north-1`, open the Haiku model and submit Anthropic's one-time use-case form if it asks. A `ValidationException: Operation not allowed` on every model, including Amazon models, is a project-level Bedrock runtime hold: confirm a payment method in AWS Settings, then open a free Account and billing support case if the playground still refuses.
+`openai.gpt-oss-20b-1:0` has to be invocable on this AWS project before a live letter or score will succeed. A `ValidationException: Operation not allowed` on every model is a project-level Bedrock runtime hold: confirm a payment method in AWS Settings, then open a free Account and billing support case if the playground still refuses.
 
 Before any command that launches a real browser (`fill_live`, `collect_live`):
 
