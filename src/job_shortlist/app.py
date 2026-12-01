@@ -46,13 +46,18 @@ class App:
         return 200, "".join(page)
 
 
-if __name__ == "__main__":
+def make_app() -> App:
     import os
+
+    from job_shortlist.llm import live_llm
+
+    return App(Store(os.environ.get("JOB_DB", "jobs.db")), live_llm())
+
+
+if __name__ == "__main__":
     from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-    from job_shortlist.llm import OpenRouter
-
-    app = App(Store(os.environ.get("JOB_DB", "jobs.db")), OpenRouter())
+    app = make_app()
 
     class Handler(BaseHTTPRequestHandler):
         def _send(self, status: int, html: str) -> None:

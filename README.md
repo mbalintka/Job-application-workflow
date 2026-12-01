@@ -5,8 +5,10 @@ Local Mac tool that lists strong job matches from Profession.hu, LinkedIn, and S
 ## Setup
 
 1. Copy the four CV texts into `profiles/` (`resume.txt`, `ee.txt`, `oneletrajz.txt`, `villamosmernok.txt`).
-2. Set `OPENROUTER_API_KEY` in your environment.
+2. Use AWS profile `personal` in Region `eu-north-1`. The default live model is the Claude Haiku inference profile `eu.anthropic.claude-haiku-5-5` (Bedrock does not offer on-demand Haiku in this Region). OpenRouter is no longer required for the default path. Optional overrides: `AWS_PROFILE`, `AWS_REGION` (or `AWS_DEFAULT_REGION`), and `BEDROCK_MODEL_ID`. Set `LLM_PROVIDER=openrouter` plus `OPENROUTER_API_KEY` only if you want the old client.
 3. Install dependencies: `uv sync --all-groups` (editable install; `python -m job_shortlist.app` works without setting `PYTHONPATH`).
+
+Claude Haiku has to be invocable on this AWS project before a live letter or score will succeed. In the Bedrock console for `eu-north-1`, open the Haiku model and submit Anthropic's one-time use-case form if it asks. A `ValidationException: Operation not allowed` on every model, including Amazon models, is a project-level Bedrock runtime hold: confirm a payment method in AWS Settings, then open a free Account and billing support case if the playground still refuses.
 
 Before any command that launches a real browser (`fill_live`, `collect_live`):
 
@@ -31,14 +33,14 @@ python -c "
 from pathlib import Path
 from job_shortlist.run import run_html
 from job_shortlist.store import Store
-from job_shortlist.llm import OpenRouter
+from job_shortlist.llm import live_llm
 
 pages = [
     ('profession', 'https://www.profession.hu/1', Path('fixtures/profession-job.html').read_text()),
     ('linkedin', 'https://www.linkedin.com/jobs/view/1', Path('fixtures/linkedin-job.html').read_text()),
     ('schonherz', 'https://schonherz.hu/1', Path('fixtures/schonherz-job.html').read_text()),
 ]
-print(run_html(pages, Store('jobs.db'), OpenRouter()))
+print(run_html(pages, Store('jobs.db'), live_llm()))
 "
 ```
 
